@@ -5,6 +5,9 @@ the questions a planning office asks, in plain language, with every number trace
 the analysis that produced it.
 
 [![CI](https://github.com/karunaredz/university-insights-dashboard/actions/workflows/ci.yml/badge.svg)](https://github.com/karunaredz/university-insights-dashboard/actions/workflows/ci.yml)
+[![Open the app](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://karunaredz-insights.streamlit.app)
+
+**Live app: [karunaredz-insights.streamlit.app](https://karunaredz-insights.streamlit.app)**
 
 ![Home page](docs/screenshots/home.png)
 
@@ -73,9 +76,10 @@ This rewrites `data/` and the manifest. Commit the result.
 
 ## Deploy
 
-The app runs on [Streamlit Community Cloud](https://streamlit.io/cloud) as it stands: create
-an app from this repository with `Home.py` as the main file. `requirements.txt` lists the
-runtime packages.
+The app is deployed on [Streamlit Community Cloud](https://streamlit.io/cloud) at
+[karunaredz-insights.streamlit.app](https://karunaredz-insights.streamlit.app), from this
+repository's `main` branch with `Home.py` as the main file. It redeploys on every push.
+`requirements.txt` lists the runtime packages.
 
 ## Tests
 
