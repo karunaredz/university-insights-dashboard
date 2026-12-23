@@ -1,0 +1,6 @@
+test,statistic,p_value,p_holm
+IMD: linear trend (Cochran-Armitage),z = -23.22,2.590930278945047e-119,1.2954651394725234e-118
+Deprivation band (IMD): independence (chi-square),X2(9) = 564.9,7.165720475500423e-116,2.8662881902001693e-115
+Declared disability: independence (chi-square),X2(1) = 114.9,8.28644825834062e-27,1.657289651668124e-26
+Gender: independence (chi-square),X2(1) = 16.3,5.3929410291507886e-05,5.3929410291507886e-05
+Age band: independence (chi-square),X2(2) = 154.2,3.2448224777668197e-34,9.734467433300459e-34

@@ -1,0 +1,7 @@
+table,rows_snowflake,rows_duckdb,columns,only_in_snowflake,only_in_duckdb,cells_compared,cells_different,worst_column,max_difference,identical
+mart.student_outcomes,32593,32593,29,0,0,945197,0,,0.0,True
+mart.presentation_summary,22,22,9,0,0,198,0,,0.0,True
+mart.weekly_engagement,3202,3202,2,0,0,6404,0,,0.0,True
+mart.equity_outcomes,23,23,4,0,0,92,0,,0.0,True
+scoring.features,27535,27535,21,0,0,578235,0,,0.0,True
+scoring.risk_scores,27535,27535,4,0,0,110140,0,,0.0,True

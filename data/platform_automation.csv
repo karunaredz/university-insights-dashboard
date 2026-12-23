@@ -1,0 +1,4 @@
+state,raw_rows,mart_clicks,scored,score_sum
+full load,10655280,39605099,27535,12157.069116
+latest weeks held back,10071649,37154305,27535,12157.069116
+after the task graph ran,10655280,39605099,27535,12157.069116

@@ -1,0 +1,332 @@
+{
+  "refreshed": "2026-12-23 02:49 UTC",
+  "repositories": {
+    "learning-analytics-pipeline": {
+      "commit": "d221654"
+    },
+    "student-retention-model": {
+      "commit": "23bbf36"
+    },
+    "snowflake-analytics-platform": {
+      "commit": "407e2eb"
+    },
+    "enrolment-forecasting": {
+      "commit": "d8b5b42"
+    },
+    "student-experience-survey": {
+      "commit": "0f45637"
+    }
+  },
+  "files": {
+    "equity_rates_imd.csv": {
+      "repository": "learning-analytics-pipeline",
+      "sources": [
+        "reports/tables/rates_imd.csv"
+      ],
+      "sha256": [
+        "d518c5d19bcebaf77bc43c74391bc504f10fa480497400ed6b156aa1b9e7211e"
+      ],
+      "rows": 11
+    },
+    "equity_adjusted.csv": {
+      "repository": "learning-analytics-pipeline",
+      "sources": [
+        "reports/tables/adjusted.csv"
+      ],
+      "sha256": [
+        "d1e7e4a56c4d2a319780711665a00b7430b2c57ca294b622fa3f37f6e8c133ae"
+      ],
+      "rows": 28
+    },
+    "equity_early_engagement.csv": {
+      "repository": "learning-analytics-pipeline",
+      "sources": [
+        "reports/tables/early_engagement.csv"
+      ],
+      "sha256": [
+        "88af02c475a095fc808dd34a16c82f57ac7cfd632f9478328b1d39108e0b0db2"
+      ],
+      "rows": 2
+    },
+    "equity_tests.csv": {
+      "repository": "learning-analytics-pipeline",
+      "sources": [
+        "reports/tables/tests.csv"
+      ],
+      "sha256": [
+        "4672f86c4a2c2fa10e9dcf3f163b5bd7dac70994e07fcfb31294c051a22c2dca"
+      ],
+      "rows": 5
+    },
+    "retention_test_metrics.csv": {
+      "repository": "student-retention-model",
+      "sources": [
+        "reports/tables/test_metrics.csv"
+      ],
+      "sha256": [
+        "c7766281be032ddb968950d8d1a28cceec2e1b73951130f638d23b0b9142b33c"
+      ],
+      "rows": 5
+    },
+    "retention_capacity_curve.csv": {
+      "repository": "student-retention-model",
+      "sources": [
+        "reports/tables/capacity_curve.csv"
+      ],
+      "sha256": [
+        "46a5ec5df6b4e1ac013b3f1b9ec0015b09d99c6aa6d7fdae38c43700c7978bc4"
+      ],
+      "rows": 8
+    },
+    "retention_calibration_bins.csv": {
+      "repository": "student-retention-model",
+      "sources": [
+        "reports/tables/calibration_bins.csv"
+      ],
+      "sha256": [
+        "e7d98bb1641dad46c591b9956a88265f20b3bda9e5045655f6d7bd059b4208de"
+      ],
+      "rows": 10
+    },
+    "retention_calibration_test.csv": {
+      "repository": "student-retention-model",
+      "sources": [
+        "reports/tables/calibration_test.csv"
+      ],
+      "sha256": [
+        "f1bd705916cdd0e55f7cc04a232791732ed85f3449b07d6d6a9e5944f02c61f3"
+      ],
+      "rows": 1
+    },
+    "retention_fairness_intervals.csv": {
+      "repository": "student-retention-model",
+      "sources": [
+        "reports/tables/fairness_intervals.csv"
+      ],
+      "sha256": [
+        "7730c542bd73d9d933ac853ba93bd3fe81d4669678df881fe1c7597aa11e7e19"
+      ],
+      "rows": 56
+    },
+    "retention_model_comparison.csv": {
+      "repository": "student-retention-model",
+      "sources": [
+        "reports/tables/model_comparison.csv"
+      ],
+      "sha256": [
+        "195a14553d42fdc140d8a2cd979a3ed17463c5c26d72c86b331ae3d3514d9fac"
+      ],
+      "rows": 2
+    },
+    "retention_permutation_importance.csv": {
+      "repository": "student-retention-model",
+      "sources": [
+        "reports/tables/permutation_importance.csv"
+      ],
+      "sha256": [
+        "14c5e7cc4781735580ac70c2aa81a1541fd054c96d32e1ea55d7d2eabe2b4297"
+      ],
+      "rows": 16
+    },
+    "enrolment_history.csv": {
+      "repository": "enrolment-forecasting",
+      "sources": [
+        "data/processed/bottom.csv"
+      ],
+      "sha256": [
+        "cc3e1facaa5073b215ba832d94fc2fd085dd0ed06cdc7d5880b369910daee3ef"
+      ],
+      "rows": 486
+    },
+    "enrolment_forecasts.csv": {
+      "repository": "enrolment-forecasting",
+      "sources": [
+        "reports/forecasts.csv"
+      ],
+      "sha256": [
+        "b2bc4c71131ba5f10c4d03d7ef9dd2990aed717ac38a50bbe6a53848f68ceb55"
+      ],
+      "rows": 90
+    },
+    "enrolment_accuracy.csv": {
+      "repository": "enrolment-forecasting",
+      "sources": [
+        "data/processed/backtest_forecasts.csv.gz"
+      ],
+      "sha256": [
+        "0974a3f02bb5738d5ba0cf58de3a7e46b7270887f1c2de81ade0a73b677005f5"
+      ],
+      "rows": 60
+    },
+    "enrolment_participation.csv": {
+      "repository": "enrolment-forecasting",
+      "sources": [
+        "data/processed/participation.csv"
+      ],
+      "sha256": [
+        "f663fb9b6f1d5f56ebc880fd808f37d1e5cd15c4da09c28e7cff575be6a7d30c"
+      ],
+      "rows": 138
+    },
+    "survey_estimates_vs_truth.csv": {
+      "repository": "student-experience-survey",
+      "sources": [
+        "reports/tables/estimates_vs_truth.csv"
+      ],
+      "sha256": [
+        "590e5bedea9fa5bbdc1877a93613c5e8fb5c9dea0bf69d2b71ce654de2a29b69"
+      ],
+      "rows": 20
+    },
+    "survey_montecarlo.csv": {
+      "repository": "student-experience-survey",
+      "sources": [
+        "reports/tables/montecarlo.csv"
+      ],
+      "sha256": [
+        "7cd3bcdd81f993e2d1c75337c30079e28249302ad8b86a528d0b6c9c704a0be2"
+      ],
+      "rows": 40
+    },
+    "survey_domain_estimates.csv": {
+      "repository": "student-experience-survey",
+      "sources": [
+        "reports/tables/domain_estimates.csv"
+      ],
+      "sha256": [
+        "429bb896f55246d5bda7c23bd7eb38529a209e4fa5afdbe63553595fcc4e55e1"
+      ],
+      "rows": 60
+    },
+    "survey_topic_prevalence.csv": {
+      "repository": "student-experience-survey",
+      "sources": [
+        "reports/tables/topic_prevalence.csv"
+      ],
+      "sha256": [
+        "deb0deb4cd6daf89657bc3358a6b479dcb05874119452e95841e85e883cc36c2"
+      ],
+      "rows": 40
+    },
+    "survey_text_topics.csv": {
+      "repository": "student-experience-survey",
+      "sources": [
+        "reports/tables/text_topics.csv"
+      ],
+      "sha256": [
+        "4b2c50b940ff63c48d170cb34ad8dde4c54e2ce48959db0ec803bfa773dbd5de"
+      ],
+      "rows": 8
+    },
+    "survey_item_agreement.csv": {
+      "repository": "student-experience-survey",
+      "sources": [
+        "reports/tables/item_agreement.csv"
+      ],
+      "sha256": [
+        "c7e4a1a6f8357e73d1640aa8141a95574edb3a7a4719ce3cb21b1748c50a8e45"
+      ],
+      "rows": 17
+    },
+    "survey_weight_diagnostics.csv": {
+      "repository": "student-experience-survey",
+      "sources": [
+        "reports/tables/weight_diagnostics.csv"
+      ],
+      "sha256": [
+        "f0ebb47304ce1154e068089aed2f38c6ae78d3cc2c72a51b2903f67223ac0d70"
+      ],
+      "rows": 3
+    },
+    "survey_text_sentiment_methods.csv": {
+      "repository": "student-experience-survey",
+      "sources": [
+        "reports/tables/text_sentiment_methods.csv"
+      ],
+      "sha256": [
+        "b6cfcce9c8e044e054e5a6051e1b4a5ed21358f46a4fed95d13594985cd4ca3b"
+      ],
+      "rows": 2
+    },
+    "survey_reliability.csv": {
+      "repository": "student-experience-survey",
+      "sources": [
+        "reports/tables/reliability.csv"
+      ],
+      "sha256": [
+        "128cbf23d675289514038a24faaa6d995c97b0d464f0b07c01608c31a4d252c3"
+      ],
+      "rows": 4
+    },
+    "platform_governance.csv": {
+      "repository": "snowflake-analytics-platform",
+      "sources": [
+        "reports/governance.md"
+      ],
+      "sha256": [
+        "841b9315396601d1071fb4bce5df1d8295c05ea38ffb5e113cd0a58cd0ef151b"
+      ],
+      "rows": 7
+    },
+    "platform_reconciliation.csv": {
+      "repository": "snowflake-analytics-platform",
+      "sources": [
+        "reports/reconciliation.md"
+      ],
+      "sha256": [
+        "fe74f6177fa32f96ba0912a9edceb1e423f3e282d597b99325a42c294eaf7a82"
+      ],
+      "rows": 6
+    },
+    "platform_load.csv": {
+      "repository": "snowflake-analytics-platform",
+      "sources": [
+        "reports/load.md"
+      ],
+      "sha256": [
+        "2d9df17038975009a432b7a035db14073bbb577c8ee230c008f8982cc244c24c"
+      ],
+      "rows": 7
+    },
+    "platform_cost_summary.csv": {
+      "repository": "snowflake-analytics-platform",
+      "sources": [
+        "reports/cost.md"
+      ],
+      "sha256": [
+        "c77fbbcde6809ec161071625f67322ae186ca4caeb7de0141fb3b2163243ee82"
+      ],
+      "rows": 4
+    },
+    "platform_cost_by_step.csv": {
+      "repository": "snowflake-analytics-platform",
+      "sources": [
+        "reports/cost.md"
+      ],
+      "sha256": [
+        "c77fbbcde6809ec161071625f67322ae186ca4caeb7de0141fb3b2163243ee82"
+      ],
+      "rows": 7
+    },
+    "platform_scoring.csv": {
+      "repository": "snowflake-analytics-platform",
+      "sources": [
+        "reports/scoring.md"
+      ],
+      "sha256": [
+        "c85860f6157fb7ea8a7952681016deeb82003effe9f62e9c05b75763d24e50bb"
+      ],
+      "rows": 2
+    },
+    "platform_automation.csv": {
+      "repository": "snowflake-analytics-platform",
+      "sources": [
+        "reports/automation.md"
+      ],
+      "sha256": [
+        "e2752c284962107acf2f31919f5c26f42b40c73108f0e37808b5b51ea21cb75f"
+      ],
+      "rows": 3
+    }
+  }
+}

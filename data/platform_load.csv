@@ -1,0 +1,8 @@
+table,file,rows_in_file,rows_loaded,copy_status,match
+raw.courses,courses.csv,22,22,LOADED,True
+raw.assessments,assessments.csv,206,206,LOADED,True
+raw.vle,vle.csv,6364,6364,LOADED,True
+raw.student_info,studentInfo.csv,32593,32593,LOADED,True
+raw.student_registration,studentRegistration.csv,32593,32593,LOADED,True
+raw.student_assessment,studentAssessment.csv,173912,173912,LOADED,True
+raw.student_vle,studentVle.csv,10655280,10655280,LOADED,True

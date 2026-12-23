@@ -1,0 +1,4 @@
+# For Streamlit Community Cloud. Development uses uv and pyproject.toml.
+streamlit>=1.50
+altair>=5.4
+pandas>=2.2
